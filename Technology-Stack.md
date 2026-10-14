@@ -46,9 +46,9 @@ It will handle:
 * Request validation
 * Communication with the database
 
-### TypeScript
+### JavaScript
 
-TypeScript will be used for the backend to provide static typing and improve code maintainability.
+JavaScript will be used for the backend to provide static typing and improve code maintainability.
 
 It will be used for:
 
@@ -116,7 +116,7 @@ The final technology stack for the project is:
 * Tailwind CSS
 * Node.js
 * Express
-* TypeScript
+* JavaScript
 * PostgreSQL
 * JWT with HttpOnly Cookies
 * Git
